@@ -122,6 +122,15 @@ The Flask dashboard provides:
 
 ---
 
+## Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Live Monitoring
+
+![Terminal](screenshots/terminal.png)
 ## Author
 
 Arshmeet Singh
