@@ -126,11 +126,11 @@ The Flask dashboard provides:
 
 ### Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/dashboard.png)
 
 ### Terminal
 
-![Terminal](screenshots/terminal.png)
+![Terminal](Screenshots/terminal.png)
 
 ## Author
 
