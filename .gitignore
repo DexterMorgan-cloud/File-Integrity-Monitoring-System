@@ -1,0 +1,9 @@
+__pycache__/
+
+logs/alerts.log
+
+monitor_status.txt
+
+baseline.txt
+
+*.pyc
